@@ -31,11 +31,16 @@ export interface InscricaoAbertaApi {
   slug: string;
   titulo: string;
   subtitulo: string | null;
-  inicio: string;
+  inicio: string | null; // null quando a data está por definir
   local: string | null;
   preco_eur: number | null;
   cor: string;
   url: string;
+  preco_a_combinar?: boolean;
+  data_a_definir?: boolean;
+  imagem?: string | null;
+  resumo?: string | null;
+  vagas_restantes?: number | null;
 }
 
 export interface EventoApi {
